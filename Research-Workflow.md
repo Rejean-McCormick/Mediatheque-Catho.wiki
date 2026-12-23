@@ -1,5 +1,9 @@
 # Research Workflow
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** The acquisition workspace, common Médiathèque engine and mediatheque-catho instance have separate roles. Private text/XML objects and receipts are not source code or wiki attachments. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 [Home](Home)
 
 ## Research spaces

@@ -1,5 +1,9 @@
 # Validation and Performance
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** The current Latin index and textometry exports are prepared for local consultation. GF 3.12 was used to build candidate forms but is not required for current consultation queries. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 [Home](Home)
 
 Textometry 1.0 was cumulatively tested on the reference Windows installation on 13 December 2026 and automatically qualified on 14 December. This is internal project qualification, not external certification. All eight functional families ran against the same consolidated installation.

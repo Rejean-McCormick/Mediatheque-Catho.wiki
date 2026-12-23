@@ -1,5 +1,11 @@
 # Médiathèque Catholica — Textometry
 
+<!-- koa-wiki-source-review-20261223:begin -->
+> **Source review — 23 December 2026.** The 14 December owner report already records the Latin baseline; the latest documentation confirms consultation should reuse, not rebuild, the corpus.
+>
+> **Version/scope: ** Textometry 1.0 (qualified Latin baseline; not a new shared-engine version). See [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23) for sources, limitations and dated evidence.
+<!-- koa-wiki-source-review-20261223:end -->
+
 Médiathèque Catholica is a private, local research library in the kOA ecosystem. Its Textometry extension connects a shared thematic charter with lexical evidence, corpus statistics and authentic editorial structures. Researchers can move from a theme to a document, a TEI division and an exact source occurrence, and back again.
 
 **Release status:** Textometry 1.0, automatically qualified on Windows on 14 December 2026. This is the Latin baseline, not a new global version of the shared Médiathèque engine. The broader multilingual architecture is a future integration path.
